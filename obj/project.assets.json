@@ -3566,11 +3566,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\jamaica\\Desktop\\FinalProject\\LogiTrack\\LogiTrack.csproj",
+      "projectUniqueName": "C:\\Users\\jamaica\\Desktop\\curso backend\\FinalProject\\LogiTrack\\LogiTrack.csproj",
       "projectName": "LogiTrack",
-      "projectPath": "C:\\Users\\jamaica\\Desktop\\FinalProject\\LogiTrack\\LogiTrack.csproj",
+      "projectPath": "C:\\Users\\jamaica\\Desktop\\curso backend\\FinalProject\\LogiTrack\\LogiTrack.csproj",
       "packagesPath": "C:\\Users\\jamaica\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\jamaica\\Desktop\\FinalProject\\LogiTrack\\obj\\",
+      "outputPath": "C:\\Users\\jamaica\\Desktop\\curso backend\\FinalProject\\LogiTrack\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\jamaica\\AppData\\Roaming\\NuGet\\NuGet.Config"
