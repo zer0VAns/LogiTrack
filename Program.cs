@@ -88,7 +88,7 @@ using (var scope = app.Services.CreateScope())
             Email = managerEmail
         };
 
-        var managerPassword = secretKey ?? "P@ssw0rd1!";
+        var managerPassword = "contraseña123";
         var createResult = await userManager.CreateAsync(managerUser, managerPassword);
         if (createResult.Succeeded)
         {
